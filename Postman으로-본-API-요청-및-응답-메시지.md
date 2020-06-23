@@ -23,7 +23,7 @@ HTTP Method를 GET으로 주고 URL을 http://localhost:9090/api/v1/products/cat
 ![](https://user-images.githubusercontent.com/56513436/85410872-98bbdf00-b5a2-11ea-87c8-66f23120e352.JPG)
 
 ## -Update(PUT)
-### * modify values of product with id
+### * Modify values of product with id
 HTTP Method로 PUT을 주고 URL을 http://localhost: 9090/api/v1/products/{id}로 주고 Body에 수정하는 Product의 정보를 넣고 Send하면 해당 id를 가진 Product의 정보가 입력한 정보로 수정된다. 응답 메시지로 수정된 Product의 id, name, category, price, manufacturer, unitInStock, description을 보여준다.
 ![](https://user-images.githubusercontent.com/56513436/85410443-10d5d500-b5a2-11ea-8877-b6a6a8b6fc8d.JPG)
 
@@ -31,7 +31,7 @@ HTTP Method로 PUT을 주고 URL을 http://localhost: 9090/api/v1/products/{id}�
 ![](https://user-images.githubusercontent.com/56513436/85410499-264aff00-b5a2-11ea-8bd6-3abff20886a9.JPG)
 
 ## -Delete(DELETE)
-### * delete product with id
+### * Delete product with id
 HTTP Method를 DELETE로 주고 URL을 http://localhost:9090/api/v1/products/{id}로 주고 Send하면 해당하는 id를 가진 Product가 삭제된다. 해당하는 Product는 삭제되어 응답 메시지로 204 No Content 메시지를 보여준다.
 ![](https://user-images.githubusercontent.com/56513436/85410559-3662de80-b5a2-11ea-95da-ce44807b6976.JPG)
 
